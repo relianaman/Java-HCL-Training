@@ -1,0 +1,17 @@
+package com.firstproject.hello;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class helloController {
+    @GetMapping()
+    public String hello() {
+        return "<h1>Hello from Controller</h1>";
+    }
+
+    @GetMapping("/bye")
+    public String bye() {
+        return "<h1>Bye from Controller</h1>";
+    }
+}

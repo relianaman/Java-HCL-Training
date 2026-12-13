@@ -1,0 +1,23 @@
+package org.jecrcuniversity.sample;
+
+import org.springframework.context.annotation.Lazy;
+import org.springframework.stereotype.Component;
+
+//@Component
+@Lazy(false)
+public class B {
+    private A a;
+
+//    public B(A a) {
+//        this.a = a;
+//    }
+
+    public B() {
+        System.out.println("B created");
+//        this.a = new A();
+    }
+
+    public void showB() {
+        System.out.println("Inside B");
+    }
+}
