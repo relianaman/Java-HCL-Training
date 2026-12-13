@@ -1,3 +1,5 @@
+package Day17;
+
 
 import java.util.Scanner;
 

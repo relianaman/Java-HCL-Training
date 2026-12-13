@@ -3,7 +3,7 @@ package Day04;
 class person {
     private String name; //private
 
-    @SuppressWarnings("unused")
+    
     int age; //default
 
     public void display(String name) { //public

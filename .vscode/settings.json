@@ -1,7 +1,8 @@
 {
     "java.debug.settings.onBuildFailureProceed": true,
     "java.project.sourcePaths": [
+        "Modern_Java",
         "Core_Java",
-        "Modern_Java"
+        "CopilotStreamDemo"
     ]
 }
